@@ -200,11 +200,6 @@ Minecraft Forge 1.20.1
 - [Talk Balloons](https://modrinth.com/mod/talk-balloons)
 
 ## Graphics/Shaders
-- [Complementary Shaders - Unbound](https://modrinth.com/shader/complementary-unbound)
-	- [Euphoria Patches](https://modrinth.com/mod/euphoria-patches)
-- [Oculus](https://modrinth.com/mod/oculus)
-	- [Iris/Oculus & GeckoLib Compat](https://modrinth.com/mod/geckoanimfix)
-	- [Iris & Oculus Flywheel Compat](https://modrinth.com/mod/iris-flw-compat)
 - [Distant Horizons](https://modrinth.com/mod/distanthorizons)
 - [Freecam](https://modrinth.com/mod/freecam)
 
