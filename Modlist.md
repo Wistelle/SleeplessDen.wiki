@@ -124,6 +124,7 @@ Minecraft Forge 1.20.1
 - [Ender Tendril](https://modrinth.com/mod/ender-tendril)
 - [Farmer's Delight](https://modrinth.com/mod/farmers-delight)
 	- [Ars Nouveau's Flavors & Delight](https://modrinth.com/mod/arsdelight)
+- [Spice of Life: Valheim Edition](https://modrinth.com/mod/spice-of-life-valheim-edition)
 - [Universal Bonemeal](https://modrinth.com/mod/universal-bone-meal)
 
 ## Building/Decorative
