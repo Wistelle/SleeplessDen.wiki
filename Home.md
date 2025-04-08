@@ -1,1 +1,1 @@
-For issues with the modpack please report it in the [issues tab].(https://github.com/Wistelle/SleeplessDen/issues).
+For issues with the modpack please report it in the [issues tab](https://github.com/Wistelle/SleeplessDen/issues).
