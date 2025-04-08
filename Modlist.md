@@ -10,9 +10,6 @@ Minecraft Forge 1.20.1
 	- [Create: Liquid Fuel](https://modrinth.com/mod/create-liquid-fuel)
 	- [Create: New Age](https://modrinth.com/mod/create-new-age)
 	- [Create Stuff & Additions](https://modrinth.com/mod/create-stuff-additions)
-- [Cobblemon](https://modrinth.com/mod/cobblemon/)
-	- [Cobblemon Integrations](https://modrinth.com/mod/cobblemon-integrations)
-	- [Create: Cobblemon Industrialized](https://modrinth.com/mod/create-cobblemon-industrialized)
 ## Combat/Movement
 - [Better Combat](https://modrinth.com/mod/better-combat)
 - [Combat Roll](https://modrinth.com/mod/combat-roll)
@@ -137,14 +134,14 @@ Minecraft Forge 1.20.1
 - [Tectonic](https://modrinth.com/datapack/tectonic)
 - [Terrablender](https://modrinth.com/mod/terrablender "Terrablender")
 - [Terralith](https://modrinth.com/mod/terralith)
-### Yung
-- [Yungs Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons)
-- [YUNG's Better End Island](https://modrinth.com/mod/yungs-better-end-island),
+### YUNG's
+- [YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons)
+- [YUNG's Better End Island](https://modrinth.com/mod/yungs-better-end-island)
 - [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples)
-- [Yungs Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts), 
-- [Yungs Better Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses)
-- [Yungs Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments)
-- [Yungs Better Witch Huts](https://modrinth.com/mod/yungs-better-witch-huts)
+- [YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts)
+- [YUNG's Better Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses)
+- [YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments)
+- [YUNG's Better Witch Huts](https://modrinth.com/mod/yungs-better-witch-huts)
 - [YUNG's Better Strongholds](https://modrinth.com/mod/yungs-better-strongholds)
 - [YUNG's Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples)
 - [YUNG's Extras](https://modrinth.com/mod/yungs-extras)
