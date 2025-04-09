@@ -1,13 +1,11 @@
 Compared to the base kit of the modpacks, there have been some configurations and balancing done by default.  
-
 ***
-
- **[Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) requires more Mana in general**
+ ### [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) requires more Mana in general
 ```diff
 - Drygmy production cost increased from 1k to 2k
 ```
 
-  **[ParCool!](https://modrinth.com/mod/parcool)'s limitations have been enforced, and slightly tweaked to be higher such that it can keep up with Create and Ars once they get going.**
+  ### [ParCool!](https://modrinth.com/mod/parcool)'s limitations have been enforced, and slightly tweaked to be higher such that it can keep up with Create and Ars once they get going.
 ```diff
 + Max Roll Speed from 1.0 to 1.5
 + Max Sprint Speed from 2.0 to 3.0
@@ -15,14 +13,36 @@ Compared to the base kit of the modpacks, there have been some configurations an
 + Max Swim Speed from 2.0 to 3.0
 ``` 
 
- **[Shield Expansion](https://modrinth.com/mod/shield-expansion) Tweaked to be a bit more like vanilla.**
+ ### [Shield Expansion](https://modrinth.com/mod/shield-expansion) Tweaked to be a bit more like vanilla.
 ```diff
 + No more cooldown from lowering shield
 ```
 
- **[Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)**
+ ### [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)
 ```diff
 = Changed the colour coding on the Entity Radar
 = List Players will also expand the minimap.
+= Lots of Information displayed
 ```
 
+### [Starter Kit](https://modrinth.com/mod/starter-kit)
+```diff
++ Start with a full set of Leather Armor, Shield and Stone Tools.
++ Start with 10 minutes of Nightvision, Energized, Speed and Shielding
+```
+
+### [EMI](https://modrinth.com/mod/emi)
+```diff
+= Configured for maximum information
++ Moved slightly to prevent blocking curios
+```
+
+### [Stylish Effects](https://modrinth.com/mod/stylish-effects)
+```diff
++ Moved Effects to prevent blocking Curios and EMI
+```
+
+### [Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone)
+```diff
++ Increased duration of ghost form from 2 minutes to 5 minutes
+```
