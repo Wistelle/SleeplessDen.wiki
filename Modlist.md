@@ -8,8 +8,6 @@ Minecraft Forge 1.20.1
 	- [StarbuncleMania](https://www.curseforge.com/minecraft/mc-mods/starbunclemania)
 - [Create](https://modrinth.com/mod/create)
 	- [Create: Central Kitchen](https://modrinth.com/mod/create-central-kitchen)
-	- ~[Create: Copycats+](https://modrinth.com/mod/copycats)~
-	- ~[Create: Dynamic Lights](https://modrinth.com/mod/create-dynamic-lights)~
 	- [Create Encased](https://modrinth.com/mod/create-encased)
 	- [Create Guardian Beam Defense](https://modrinth.com/mod/create-guardian-beam-defense)
 	- [Create: Liquid Fuel](https://modrinth.com/mod/create-liquid-fuel)
@@ -28,10 +26,8 @@ Minecraft Forge 1.20.1
 ## Death and Spawning
 - [Campfire Spawn and Tweaks](https://modrinth.com/mod/campfire-spawn-and-tweaks)
 - [Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone)
-- [Healing Campfire](https://modrinth.com/mod/healing-campfire)
 
 ## UI
-- [Appleskin](https://modrinth.com/mod/appleskin)
 - [BetterF3](https://modrinth.com/mod/betterf3)
 - [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions)
 - [Improved Sign Editing](https://modrinth.com/mod/improved-sign-editing)
@@ -39,7 +35,7 @@ Minecraft Forge 1.20.1
 - [Item Borders](https://modrinth.com/mod/item-borders)
 - [Item Highlighter](https://modrinth.com/mod/item-highlighter)
 - [Jade](https://modrinth.com/mod/jade)
-- [Jade Addons (Neo/Forge)](https://modrinth.com/mod/jade-addons-forge)
+	- [Jade Addons (Neo/Forge)](https://modrinth.com/mod/jade-addons-forge)
 - [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)
 - [Overflowing Bars](https://modrinth.com/mod/overflowing-bars/version/v8.0.0-1.20.1-Forge)
 - [Patchouli](https://modrinth.com/mod/patchouli)
@@ -55,9 +51,7 @@ Minecraft Forge 1.20.1
 - [KeyBind Bundles](https://modrinth.com/mod/keybind-bundles)
 
 ## Crafting
-- [JEI](https://modrinth.com/mod/jei)
-	- [Just Enough Effect Descriptions (JEED)](https://modrinth.com/mod/just-enough-effect-descriptions-jeed)
-	- [Just Enough Resources (JER)](https://modrinth.com/mod/just-enough-resources-jer)
+
 - [EMI](https://modrinth.com/mod/emi)
 	- [EMIffect](https://modrinth.com/mod/emiffect)
 	- [EMI Trades](https://modrinth.com/mod/emitrades)
@@ -93,9 +87,6 @@ Minecraft Forge 1.20.1
 - [Comforts](https://modrinth.com/mod/comforts)
 - [Elytra Slot](https://modrinth.com/mod/elytra-slot)
 - [Expanded Combat](https://modrinth.com/mod/expanded-combat)
-	- ~[Ars Expanded Combat Compat](https://modrinth.com/mod/ec-ars-compat)~
-	- [EC Aquamirae Compat](https://modrinth.com/mod/ec-aquamirae-compat)
-	- ~[EC Create Compat](https://modrinth.com/mod/ec-create-compat)~
 	- [EC Samurai Dynasty Compat](https://modrinth.com/mod/ec-es-compat)
 - [Samurai Dynasty](https://modrinth.com/mod/epic-samurais)
 - [Simply Swords](https://modrinth.com/mod/simply-swords)
@@ -134,10 +125,20 @@ Minecraft Forge 1.20.1
 - [Block Runner](https://modrinth.com/mod/block-runner)
 - [Building Wands](https://modrinth.com/mod/building-wands)
 - [Diagonal Fences](https://modrinth.com/mod/diagonal-fences)
+- [Diagonal Walls](https://modrinth.com/mod/diagonal-walls)
+- [Diagonal Windows](https://modrinth.com/mod/diagonal-windows)
 - [Dynamic Lights](https://modrinth.com/datapack/dynamic-lights)
 - [Leaves Be Gone](https://modrinth.com/mod/leaves-be-gone)
 - [Macaw's Fences and Walls](https://modrinth.com/mod/macaws-fences-and-walls)
-- [Macaw' Furniture](https://modrinth.com/mod/macaws-furniture)
+- [Macaw's Furniture](https://modrinth.com/mod/macaws-furniture)
+- [Macaw's Windows](https://modrinth.com/mod/macaws-windows)
+- [Macaw's Doors](https://modrinth.com/mod/macaws-doors)
+- [Macaw's Bridges](https://modrinth.com/mod/macaws-bridges)
+- [Macaw's Trapdoors](https://modrinth.com/mod/macaws-trapdoors)
+- [Macaw's Roofs](https://modrinth.com/mod/macaws-roofs)
+- [Macaw's Paths and Pavings](https://modrinth.com/mod/macaws-paths-and-pavings)
+- [Macaw's Lights and Lamps](https://modrinth.com/mod/macaws-lights-and-lamps)
+- [Macaw's Paintings](https://modrinth.com/mod/macaws-paintings)
 - [Magnum Torch](https://modrinth.com/mod/magnum-torch)
 - [Naturalist](https://modrinth.com/mod/naturalist)
 - [Quark](https://modrinth.com/mod/quark)
@@ -151,7 +152,6 @@ Minecraft Forge 1.20.1
 ## World Generation
 - [Abridged](https://modrinth.com/mod/abridged)
 - [Aeroblender](https://modrinth.com/mod/aeroblender "Aeroblender")
-- [Aether](https://modrinth.com/mod/aether)
 - [Incendium](https://modrinth.com/mod/incendium) 
 - [Integrated Stronghold](https://modrinth.com/mod/integrated-stronghold)
 - [Nullscape](https://modrinth.com/mod/nullscape)
@@ -177,6 +177,7 @@ Minecraft Forge 1.20.1
 	- [The Aether: Redux](https://modrinth.com/mod/the-aether-redux)
 - [Aquamirae](https://modrinth.com/mod/aquamirae)
 	- [Aqua Combat](https://modrinth.com/mod/aqua-combat)
+	- [EC Aquamirae Compat](https://modrinth.com/mod/ec-aquamirae-compat)
 - [Better Archeology](https://modrinth.com/mod/better-archeology)
 - [Dimensional Dungeons](https://modrinth.com/mod/dimensional-dungeons)
 - [Shadowlands](https://modrinth.com/mod/shadowlands)
@@ -223,7 +224,16 @@ Minecraft Forge 1.20.1
 - [ModernFix](https://modrinth.com/mod/modernfix)
 - [Mods Optimizer](https://modrinth.com/mod/mods-optimizer)
 - [Not Enough Crashes](https://modrinth.com/mod/notenoughcrashes)
-- [Packet Fixer](https://modrinth.com/mod/packet-fixer)
-
-# Resources
+- [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save)
+### Resources
 https://github.com/TheUsefulLists/UsefulMods/blob/main/Performance/Performance120.md#forge-120x
+## Waiting for Updates
+- [Create: Copycats+](https://modrinth.com/mod/copycats)
+- [Create: Dynamic Lights](https://modrinth.com/mod/create-dynamic-lights)
+- [Ars Expanded Combat Compat](https://modrinth.com/mod/ec-ars-compat)
+- [EC Create Compat](https://modrinth.com/mod/ec-create-compat)
+### Caused issues
+- [JEI](https://modrinth.com/mod/jei)
+	- [Just Enough Effect Descriptions (JEED)](https://modrinth.com/mod/just-enough-effect-descriptions-jeed)
+	- [Just Enough Resources (JER)](https://modrinth.com/mod/just-enough-resources-jer)
+- [Packet Fixer](https://modrinth.com/mod/packet-fixer)
