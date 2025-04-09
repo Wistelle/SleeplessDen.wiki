@@ -161,7 +161,6 @@ Minecraft Forge 1.20.1
 - [Terrablender](https://modrinth.com/mod/terrablender "Terrablender")
 - [Terralith](https://modrinth.com/mod/terralith)
 	- [Remove Terralith Intro Message](https://modrinth.com/datapack/remove-terralith-intro-message)
-### YUNG's
 - [YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons)
 - [YUNG's Better End Island](https://modrinth.com/mod/yungs-better-end-island)
 - [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples)
@@ -227,12 +226,14 @@ Minecraft Forge 1.20.1
 - [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save)
 ### Resources
 https://github.com/TheUsefulLists/UsefulMods/blob/main/Performance/Performance120.md#forge-120x
+
+# Not in Use
 ## Waiting for Updates
 - [Create: Copycats+](https://modrinth.com/mod/copycats)
 - [Create: Dynamic Lights](https://modrinth.com/mod/create-dynamic-lights)
 - [Ars Expanded Combat Compat](https://modrinth.com/mod/ec-ars-compat)
 - [EC Create Compat](https://modrinth.com/mod/ec-create-compat)
-### Caused issues
+## Caused issues
 - [JEI](https://modrinth.com/mod/jei)
 	- [Just Enough Effect Descriptions (JEED)](https://modrinth.com/mod/just-enough-effect-descriptions-jeed)
 	- [Just Enough Resources (JER)](https://modrinth.com/mod/just-enough-resources-jer)
