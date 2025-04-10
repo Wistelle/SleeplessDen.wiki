@@ -29,7 +29,12 @@ Mana reworked to regen slower, but have a higher mana cap.
 ### [Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone)
 
 ```diff
-+ Increased duration of ghost form from 2 minutes to 5 minutes
+Server Configs
++ Increased duration of ghost form from 2 minutes to 10 minutes
+ 
+Client Configs
++ priorize_tool_on_hotbar = true
+- font_rule = "VANILLA"
 ```
 
 ### [EMI](https://modrinth.com/mod/emi)
