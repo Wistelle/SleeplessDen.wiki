@@ -21,6 +21,7 @@ Minecraft Forge 1.20.1
 ## Combat/Movement
 - [Better Combat](https://modrinth.com/mod/better-combat)
 - [ParCool!](https://modrinth.com/mod/parcool)
+	- [ParCool+ / Compatibility Addon](https://www.curseforge.com/minecraft/mc-mods/parcool-compatibility-addon)
 - [Shield Expansion](https://modrinth.com/mod/shield-expansion)
 
 ## Death and Spawning
@@ -30,6 +31,7 @@ Minecraft Forge 1.20.1
 ## UI
 - [BetterF3](https://modrinth.com/mod/betterf3)
 - [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions)
+- [Forge Config Screens](https://modrinth.com/mod/forge-config-screens)
 - [Improved Sign Editing](https://modrinth.com/mod/improved-sign-editing)
 - [InvMove](https://modrinth.com/mod/invmove)
 - [Item Borders](https://modrinth.com/mod/item-borders)
@@ -39,6 +41,7 @@ Minecraft Forge 1.20.1
 - [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)
 - [Overflowing Bars](https://modrinth.com/mod/overflowing-bars/version/v8.0.0-1.20.1-Forge)
 - [Patchouli](https://modrinth.com/mod/patchouli)
+- [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier)
 - [Seamless](https://modrinth.com/mod/seamless)
 - [Searchables](https://modrinth.com/mod/searchables)
 - [Stylish Effects](https://modrinth.com/mod/stylish-effects)
@@ -52,13 +55,14 @@ Minecraft Forge 1.20.1
 
 ## Crafting
 
+- [Almost Unified](https://modrinth.com/mod/almost-unified)
 - [EMI](https://modrinth.com/mod/emi)
 	- [EMIffect](https://modrinth.com/mod/emiffect)
 	- [EMI Trades](https://modrinth.com/mod/emitrades)
 	- [EMI Loot](https://modrinth.com/mod/emi-loot)
 	- [EMI Enchanting](https://modrinth.com/mod/emi-enchanting)
 	- [EMI Ores](https://modrinth.com/mod/emi-ores)
-- [Almost Unified](https://modrinth.com/mod/almost-unified)
+- [JEI](https://modrinth.com/mod/jei)
 - [Polymorph](https://modrinth.com/mod/polymorph)
 
 ## Navigation and Exploration
@@ -68,8 +72,6 @@ Minecraft Forge 1.20.1
 - [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims)
 - [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)
 - [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)
-
-## Resource Generation
 
 ## Storage
 - [Carry On](https://modrinth.com/mod/carry-on)
@@ -87,7 +89,6 @@ Minecraft Forge 1.20.1
 - [Comforts](https://modrinth.com/mod/comforts)
 - [Elytra Slot](https://modrinth.com/mod/elytra-slot)
 - [Expanded Combat](https://modrinth.com/mod/expanded-combat)
-	- [EC Samurai Dynasty Compat](https://modrinth.com/mod/ec-es-compat)
 - [Samurai Dynasty](https://modrinth.com/mod/epic-samurais)
 - [Simply Swords](https://modrinth.com/mod/simply-swords)
 - [Tinkers Construct](https://modrinth.com/mod/tinkers-construct)
@@ -113,6 +114,7 @@ Minecraft Forge 1.20.1
 - [Blazing Bamboo](https://modrinth.com/mod/blazingbamboo)
 - [CoffeeCraft](https://modrinth.com/mod/coffeecraft)
 - [Ender Tendril](https://modrinth.com/mod/ender-tendril)
+- [FallingTree](https://modrinth.com/mod/fallingtree)
 - [Farmer's Delight](https://modrinth.com/mod/farmers-delight)
 	- [Ars Nouveau's Flavors & Delight](https://modrinth.com/mod/arsdelight)
 - [Spice of Life: Valheim Edition](https://modrinth.com/mod/spice-of-life-valheim-edition)
@@ -176,7 +178,6 @@ Minecraft Forge 1.20.1
 	- [The Aether: Redux](https://modrinth.com/mod/the-aether-redux)
 - [Aquamirae](https://modrinth.com/mod/aquamirae)
 	- [Aqua Combat](https://modrinth.com/mod/aqua-combat)
-	- [EC Aquamirae Compat](https://modrinth.com/mod/ec-aquamirae-compat)
 - [Better Archeology](https://modrinth.com/mod/better-archeology)
 - [Dimensional Dungeons](https://modrinth.com/mod/dimensional-dungeons)
 - [Shadowlands](https://modrinth.com/mod/shadowlands)
@@ -200,41 +201,47 @@ Minecraft Forge 1.20.1
 - [Starter Kit](https://modrinth.com/mod/starter-kit)
 - [Talk Balloons](https://modrinth.com/mod/talk-balloons)
 
-## Graphics/Shaders
-- [Distant Horizons](https://modrinth.com/mod/distanthorizons)
-- [Freecam](https://modrinth.com/mod/freecam)
-
 ## Cosmetic
 - [Better Third Person](https://modrinth.com/mod/better-third-person)
 - [Distinguished Potions](https://modrinth.com/mod/distinguished-potions)
 - [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked/download/4600191)
+- [Create Style Sophisticated Backpacks](https://modrinth.com/resourcepack/create-sophisticated-backpacks)
 - [Simple Hats](https://modrinth.com/mod/simple-hats)
 - [What Are They Up To (Watut)](https://modrinth.com/mod/what-are-they-up-to)
 - [YDM's Weapon master](https://modrinth.com/mod/weaponmaster)
 
 ## Performance
 - [Canary](https://modrinth.com/mod/canary)
-- [Chunky](https://modrinth.com/plugin/chunky)
 - [Clumps](https://modrinth.com/mod/clumps)
 - [Embeddium](https://modrinth.com/mod/embeddium)
 - [Entity Culling](https://modrinth.com/mod/entityculling)
 - [FerriteCore](https://modrinth.com/mod/ferrite-core)
 - [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix)
 - [ModernFix](https://modrinth.com/mod/modernfix)
-- [Mods Optimizer](https://modrinth.com/mod/mods-optimizer)
 - [Not Enough Crashes](https://modrinth.com/mod/notenoughcrashes)
 - [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save)
 ### Resources
 https://github.com/TheUsefulLists/UsefulMods/blob/main/Performance/Performance120.md#forge-120x
 
+## Administration
+- [Chunky](https://modrinth.com/plugin/chunky)
+- [Item Obliterator](https://modrinth.com/mod/item-obliterator)
+- [Mods Optimizer](https://modrinth.com/mod/mods-optimizer)
+
+
 # Not in Use
 ## Waiting for Updates
 - [Create: Copycats+](https://modrinth.com/mod/copycats)
+- [Create: Dreams & Desires](https://modrinth.com/mod/create-dreams-and-desires)
 - [Create: Dynamic Lights](https://modrinth.com/mod/create-dynamic-lights)
-- [Ars Expanded Combat Compat](https://modrinth.com/mod/ec-ars-compat)
-- [EC Create Compat](https://modrinth.com/mod/ec-create-compat)
 ## Caused issues
-- [JEI](https://modrinth.com/mod/jei)
-	- [Just Enough Effect Descriptions (JEED)](https://modrinth.com/mod/just-enough-effect-descriptions-jeed)
-	- [Just Enough Resources (JER)](https://modrinth.com/mod/just-enough-resources-jer)
+- [Default Dark Mode](https://modrinth.com/resourcepack/default-dark-mode)
+- [Distant Horizons](https://modrinth.com/mod/distanthorizons)
+- [Just Enough Effect Descriptions (JEED)](https://modrinth.com/mod/just-enough-effect-descriptions-jeed)
+- [Just Enough Resources (JER)](https://modrinth.com/mod/just-enough-resources-jer)
 - [Packet Fixer](https://modrinth.com/mod/packet-fixer)
+- Removed due to item bloat and missing recipes
+	- [Ars Expanded Combat Compat](https://modrinth.com/mod/ec-ars-compat)
+	- [EC Aquamirae Compat](https://modrinth.com/mod/ec-aquamirae-compat)
+	- [EC Create Compat](https://modrinth.com/mod/ec-create-compat)
+	- [EC Samurai Dynasty Compat](https://modrinth.com/mod/ec-es-compat)
