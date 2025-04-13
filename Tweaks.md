@@ -44,21 +44,34 @@ Client Configs
 + Moved slightly to prevent blocking curios
 ```
 
+[FallingTree](https://modrinth.com/mod/fallingtree)
+```diff
++ breakMode": "FALL_ITEM"
+- speedMultiplicand: 1.0
+```
+
 ### [Mods Optimizer](https://modrinth.com/mod/mods-optimizer)
 
 ```diff
 + Added `keymap` as client side
 ```
 
+### [Item Obliterator](https://modrinth.com/mod/item-obliterator)
+```diff
+- Obliterated Supplementaries' Quiver
+```
 ### [ParCool!](https://modrinth.com/mod/parcool)
 
   Limitations have been enforced, and slightly tweaked to be higher such that it can keep up with Create and Ars once they get going.
 
 ```diff
-+ Max Roll Speed from 1.0 to 1.5
-+ Max Sprint Speed from 2.0 to 3.0
++ Limitations Enforced = true
+- allow_infinite_stamina = false
+- allow_disabling_wall_jump_cooldown = false
++ Max Roll Speed from 1.0 to 2.0
++ Max Sprint Speed from 2.0 to 4.0
++ Max Swim Speed from 2.0 to 4.0
 = Fast run also replaces Sprint.
-+ Max Swim Speed from 2.0 to 3.0
 ``` 
 
 ### [Shield Expansion](https://modrinth.com/mod/shield-expansion)
@@ -71,6 +84,8 @@ Client Configs
 
 ```diff
 + Start with a full set of Leather Armor, Shield and Stone Tools.
++ Start with a Copper Backpack with Feeding Upgrade
++ Start with various sushis.
 + Start with 10 minutes of Nightvision, Energized, Speed and Shielding
 ```
 
